@@ -82,6 +82,11 @@ line="${dir_name}${reset}"
 [ -n "$git_info" ] && line+="${sep}${magenta}${git_info}${reset}"
 line+="${sep}${model_str}"
 [ -n "$effort_str" ] && line+="${sep}${dim}effort${reset} ${effort_str}"
+
+if [ "$output_style" != "null" ] && [ "$output_style" != "default" ]; then
+    line+="${sep}${dim}output${reset} ${output_style}${reset}"
+fi
+
 line+="${sep}${dim}ctx${reset} ${ctx_color}${ctx_pct}%${reset}"
 
 if [ -n "$fh_pct_raw" ]; then
@@ -100,10 +105,6 @@ if [ -n "$sd_pct_raw" ]; then
     sd_suffix=""
     [ -n "$sd_reset" ] && sd_suffix=" ${dim}↻$(fmt_duration $((sd_reset - now)))${reset}"
     line+="${sep}${dim}weekly${reset} ${sd_color}${sd_pct}%${reset}${sd_suffix}"
-fi
-
-if [ "$output_style" != "null" ] && [ "$output_style" != "default" ]; then
-    line+="${sep}${dim}${output_style}${reset}"
 fi
 
 printf "%b" "$line"
