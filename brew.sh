@@ -39,15 +39,12 @@ brew install cloudflared
 brew install expo-orbit
 
 # Install Fonts
-brew install font-fira-code
-brew install font-victor-mono
 brew install font-cascadia-code
 
 # Install Casks
 brew install rectangle
 brew install cloudflare-warp
 brew install google-chrome
-brew install arc
 brew install visual-studio-code
 brew install warp
 brew install mole
