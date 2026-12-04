@@ -26,6 +26,8 @@ brew install git
 
 # Install GitHub CLI
 brew install gh
+# Install GitLab CLI
+brew install glab
 
 # Install WiFi Password
 brew install wifi-password
