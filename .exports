@@ -20,9 +20,11 @@ export HOMEBREW_CASK_OPTS="--appdir=/Applications";
 # Set Starship config file location
 export STARSHIP_CONFIG=~/.starship
 
+# GitHub
+export GH_TELEMETRY=false
 # Claude Code, Bun, Supabase
 export DO_NOT_TRACK=1
 # Claude Code (Sentry)
 export DISABLE_ERROR_REPORTING=1
-# GitHub
-export GH_TELEMETRY=false
+# Skills
+export DISABLE_TELEMETRY=1
