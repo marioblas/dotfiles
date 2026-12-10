@@ -48,7 +48,7 @@ brew install rectangle
 brew install cloudflare-warp
 brew install google-chrome
 brew install visual-studio-code
-brew install warp
+brew install rex-app
 brew install mole
 brew install iina
 brew install responsively
