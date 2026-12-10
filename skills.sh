@@ -10,4 +10,7 @@ pnpx skills@latest add mattpocock/skills
 pnpx skills@latest add emilkowalski/skills
 
 # Improve: audits any codebase and writes implementation plans for other agents to execute
-pnpx skills add https://github.com/shadcn/improve --skill improve
+pnpx skills@latest add shadcn/improve --skill improve
+
+# Skills for modern web guidance
+pnpx skills@latest add GoogleChrome/modern-web-guidance
